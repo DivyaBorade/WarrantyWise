@@ -1,0 +1,1 @@
+CREATE DATABASE warrantywise_db;

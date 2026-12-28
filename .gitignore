@@ -1,0 +1,25 @@
+# Java / Spring Boot
+backend/target/
+backend/.idea/
+*.class
+
+# ZIP files
+backend.zip
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
